@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puppy Lovers Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            color: #333;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .main-title {
+            text-align: center;
+            font-size: 2.2rem;
+       
+            color: white;
+            background-color: #345675;
+            padding: 20px;
+        }
+        
+        .big-image {
+            width: 100%;
+            height: 300px;
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .three-image-row {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 35px;
+        }
+        
+        .row-item {
+            height: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+    
+        
+        /* RED MISSING BOX - Default visible */
+        .red-missing-box {
+            background-color: #ff0000;    
+            color: black;                 
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-align: center;
+            padding: 20px;
+            border: none;
+            /* display: flex; */
+            justify-content: center;
+            align-items: center;
+        }
+       
+        .more-puppies-title {
+            text-align: center;
+            font-size: 1.8rem;
+            margin: 30px 0 20px 0;
+           
+        }
+        
+        .two-medium-images {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+           
+        }
+        
+        .medium-image-box {
+            height: 200px;
+            border: 1px solid #ccc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 25px 0;
+            color:white;
+            background: #345675;
+        }
+        
+        .developer-name {
+            font-weight: bold;
+            color: white;
+        }
+    
+        @media (max-width: 767px) {
+            .red-missing-box {
+                display: none;
+            }
+        }
+        
+        /* ====== TABLET (768px to 1023px) ====== */
+        @media (min-width: 768px) {
+            .big-image {
+                height: 400px;
+            }
+            
+            .three-image-row {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+            
+            .row-item {
+                flex: 1;
+                height: 180px;
+                margin: 0 5px;
+            }
+            
+            .two-medium-images {
+                flex-direction: row;
+            }
+            
+            .medium-image-box {
+                flex: 1;
+                height: 250px;
+            }
+            
+            .main-title {
+                font-size: 2.8rem;
+            }
+            
+            .more-puppies-title {
+                font-size: 2.2rem;
+            }
+            /* Red box visible on tablet */
+            .red-missing-box {
+                display: flex;
+            }
+        }
+        
+        /* ====== DESKTOP (1024px and above) ====== */
+        @media (min-width: 1024px) {
+            body {
+                padding: 40px;
+            }
+            
+            .main-title {
+                font-size: 3.2rem;
+                padding: 25px;
+                
+            
+            }
+            
+            .big-image {
+                height: 500px;
+                margin-bottom: 40px;
+            }
+            
+            .three-image-row {
+                margin-bottom: 50px;
+                gap: 25px;
+            }
+            
+            .row-item {
+                height: 220px;
+            }
+            
+            .more-puppies-title {
+                font-size: 2.5rem;
+                margin: 40px 0 30px 0;
+            }
+            
+            .two-medium-images {
+                gap: 30px;
+                margin-bottom: 60px;
+            }
+            
+            .medium-image-box {
+                height: 300px;
+            }
+            
+            footer {
+                padding: 30px 0;
+                font-size: 1.1rem;
+            }
+            
+            /*desktop */
+            .red-missing-box {
+                /* display: flex; */
+            }
+            
+           
+        
+        }
+    </style>
+</head>
+<body>
+    <h1 class="main-title">Puppy Lovers Page</h1>
+    
+    <div class="big-image">
+        <img src="/banner-puppies.jpg" alt="Cute puppy" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+    </div>
+
+    <div class="three-image-row">
+        <div class="row-item small-image-box">
+            <img src="/puppy-1.jpg" alt="Small puppy 1" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+        </div>
+        
+        <div class="row-item red-missing-box">
+            Puppy missing here!!
+        </div>
+        
+        <div class="row-item small-image-box">
+            <img src="/puppy-2.jpg" alt="Small puppy 2" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+        </div>
+    </div>
+
+    <h2 class="more-puppies-title">More Puppies</h2>
+
+    <div class="two-medium-images">
+        <div class="medium-image-box">
+            <img src="/puppy-3.jpg" alt="Medium puppy 1" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+        </div>
+        
+        <div class="medium-image-box">
+            <img src="/puppy-4.jpg" alt="Medium puppy 2" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+        </div>
+    </div>
+    
+    <footer>
+        <p>Developed by: <span class="developer-name">{Tesnim.M}</span></p>
+    </footer>
+</body>
+</html>
